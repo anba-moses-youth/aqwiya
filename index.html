@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#1b7f79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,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"><link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>الأقوياء بالمسيح</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;touch-action:manipulation}
+body{font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:#fff8ec;color:#2b2b2b;font-size:20px;line-height:1.6}
+header{background:#1b7f79;color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px}
+header h1{font-size:24px;margin:0;flex:1}
+header button{background:#ffffff33;color:#fff;border:0;border-radius:12px;font-size:26px;width:52px;height:52px}
+main{padding:14px 14px 100px;max-width:720px;margin:auto}
+.card{background:#fff;border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}
+.hero{background:linear-gradient(135deg,#1b7f79,#f2a900);color:#fff;text-align:center}
+.hero h2{margin:4px 0;font-size:28px}.hero .big{font-size:56px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{background:#fff;border:0;border-radius:22px;padding:18px 8px;font-size:22px;font-weight:700;color:#1b5e59;box-shadow:0 2px 8px #0002;display:flex;flex-direction:column;align-items:center;gap:6px;font-family:inherit}
+.tile .e{font-size:54px;line-height:1}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;font-size:22px;font-weight:700;background:#1b7f79;color:#fff;margin:10px 0;font-family:inherit}
+.btn.gold{background:#f2a900;color:#3a2a00}.btn.red{background:#c0392b}.btn.gray{background:#e4e0d6;color:#333}
+input,textarea,select{width:100%;font-size:22px;padding:14px;border:2px solid #cfc8b8;border-radius:14px;margin:6px 0;font-family:inherit;background:#fff}
+label{font-weight:700;font-size:18px;color:#555}
+.row{display:flex;align-items:center;gap:10px}
+.pill{display:inline-block;background:#e3f4f2;color:#1b5e59;border-radius:20px;padding:4px 14px;font-size:18px;font-weight:700}
+.att{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:12px 14px;margin:8px 0;box-shadow:0 1px 5px #0002;border:3px solid transparent}
+.att .nm{flex:1;font-size:23px;font-weight:700}
+.att .st{font-size:34px}
+.att.p{border-color:#2e9e5b;background:#eafaf0}.att.a{border-color:#c0392b;background:#fdeceb}
+.dates{display:flex;gap:8px;overflow-x:auto;padding:4px 0}
+.dates button{flex:none;border:2px solid #1b7f79;background:#fff;border-radius:16px;padding:10px 14px;font-size:19px;font-weight:700;color:#1b7f79;font-family:inherit}
+.dates button.on{background:#1b7f79;color:#fff}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;box-shadow:0 -2px 10px #0003;z-index:6}
+nav button{flex:1;border:0;background:none;padding:8px 2px;font-size:15px;font-weight:700;color:#777;font-family:inherit}
+nav button .e{display:block;font-size:30px}
+nav button.on{color:#1b7f79}
+.tl{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed #ddd}.tl b{color:#1b7f79;min-width:62px;font-size:22px}
+h3{font-size:24px;color:#1b5e59;margin:10px 0 4px}
+.verse{background:#fff3cf;border-radius:16px;padding:12px;font-size:21px}
+.key{background:#1b7f79;color:#fff;border-radius:16px;padding:14px;text-align:center;font-size:26px;font-weight:800}
+.story p{margin:8px 0;font-size:22px}
+details{background:#fff;border-radius:16px;padding:12px 14px;margin:10px 0;box-shadow:0 1px 5px #0002}
+summary{font-size:23px;font-weight:800;color:#1b5e59}
+.big-txt{font-size:30px}
+.sm{font-size:17px;color:#666}
+.x{color:#c0392b;font-weight:700}
+.stat{display:flex;justify-content:space-around;text-align:center}.stat b{display:block;font-size:34px;color:#1b7f79}
+#toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#222;color:#fff;border-radius:14px;padding:12px 20px;font-size:19px;display:none;z-index:9}
+</style></head><body>
+<header><button id="back" style="display:none" onclick="go('home')">➡️</button><h1 id="ttl">الأقوياء بالمسيح</h1><button onclick="refreshApp()" title="تحديث">🔄</button></header>
+<main id="app"></main>
+<nav id="nav"></nav><div id="toast"></div>
+<script>
+const SERIES = {
+ title: "رحلة لحد المذود",
+ sub: "٤ أسابيع لحد عيد الميلاد",
+ slogan: "ربنا جاي ليا أنا ❤️",
+ weeks: [
+ { n:1, date:"2026-12-06", dl:"الأحد ٦ ديسمبر", name:"الملاك بيبشّر", icon:"👼",
+   key:"لا تخافوا.. ربنا معانا",
+   verse:"«لا تخافي يا مريم، لأنك وجدتِ نعمة عند الله» (لوقا ١: ٣٠)",
+   story:[
+    "في بلدة اسمها الناصرة كانت بنت بسيطة اسمها مريم، بتحب ربنا قوي.",
+    "في يوم جه لها ملاك اسمه جبرائيل وقال لها: «سلام لك، الرب معك».",
+    "مريم اتخضت شوية، فالملاك طمنها وقال: «لا تخافي».",
+    "وقال لها إن ربنا اختارها عشان يجي منها يسوع، ابن الله، ويبقى معانا.",
+    "مريم قالت بقلب مطمّن: «هوذا أنا أمة الرب، ليكن لي كقولك».",
+    "ربنا بيختار البسطاء وبيحبهم، وكل واحد فينا غالي عنده."],
+   lesson:"ربنا بيحبني زي ما أنا، ومش لازم أخاف. هو دايماً معايا.",
+   qs:["مين اللي جه لمريم؟ (الملاك جبرائيل)","الملاك قال لها إيه؟ (لا تخافي)","ربنا بيحبنا؟ (أيوه ❤️)"],
+   games:[
+    {t:"الملاك والرسالة 💌",d:"جوه علبة ظروف ملونة. كل مخدوم يختار ظرف، ويطلع منه صورة (قلب، نجمة، صليب، ابتسامة) ويقول اسمها. الخادم يقول: «ده رسالة من ربنا: بيحبك!»"},
+    {t:"باس الكورة وانت قاعد ⚽",d:"الكل قاعدين في دايرة. نمرر كورة خفيفة أو بالونة من واحد للتاني على موسيقى ترنيمة. لما الموسيقى تقف، اللي معاه البالونة يقول اسمه ويسلّم على الكل."}],
+   fun:[
+    {t:"ترنيمة بحركات 🎶",d:"ترنيمة بسيطة بحركات إيد وراس (تصفيق، رفع الإيدين، قلب بالإيدين). اللي مش قادر يتحرك يعمل الحركة بعينه أو بابتسامته."},
+    {t:"تلوين الملاك 🎨",d:"ورقة ملاك كبيرة بخطوط سميكة. لوّن بالأصابع أو بالإسفنج للي إيده تعبانة."}],
+   hymn:"ترنيمة قصيرة عن البشارة أو «افرحي يا مريم»",
+   tips:"كرر الجملة الأساسية ٣ مرات بصوت واضح، واتأكد إن كل واحد قال اسمه. استخدم صور كبيرة أكتر من الكلام."},
+ { n:2, date:"2026-12-13", dl:"الأحد ١٣ ديسمبر", name:"فرحة اللقاء", icon:"🤗",
+   key:"لما نحب بعض بنفرح",
+   verse:"«فلما سمعت أليصابات سلام مريم ارتكض الجنين في بطنها» (لوقا ١: ٤١)",
+   story:[
+    "مريم سمعت إن قريبتها أليصابات هتبقى أم، ففرحت قوي وقامت تزورها بسرعة.",
+    "أليصابات كانت كبيرة في السن، ومريم راحت تساعدها وتفرح معاها.",
+    "أول ما مريم سلّمت، أليصابات حسّت بفرح كبير جوه قلبها.",
+    "الاتنين فرحوا وسبّحوا ربنا مع بعض.",
+    "الزيارة والسلام والحضن بيفرّحوا الناس وبيفرّحوا ربنا."],
+   lesson:"لما أزور حد وأسلم عليه وأحبه، الفرحة بتكبر. محدش لوحده.",
+   qs:["مريم راحت عند مين؟ (أليصابات)","مريم عملت إيه لما وصلت؟ (سلّمت)","إحنا نعمل إيه لأصحابنا؟ (نسلم عليهم ونحبهم)"],
+   games:[
+    {t:"السلام والحضن 🤗",d:"كل مخدوم يختار صورة وش (فرحان، حزين، متفاجئ) ويوري لزميله. زميله يسلم عليه بالإيد أو بحضن خفيف. بنتعلم نسلم على بعض."},
+    {t:"مين ناقص؟ 👀",d:"٥ حاجات على الترابيزة (قلب، نجمة، كورة، كوباية، شمعة). الكل يغمض عينيه والخادم يشيل واحدة. نفتح ونخمن مين اللي اختفى."}],
+   fun:[
+    {t:"هدية الحب 🎁",d:"كل واحد يعمل كارت بسيط (ملصقات وألوان) ويدّيه لحد يحبه في الاجتماع. الخادم يساعد في الكتابة: «أنا بحبك»."},
+    {t:"تصفيق بالأسماء 👏",d:"ندور على الدايرة ونصفق على اسم كل واحد ونقول له: «أهلاً يا ...»."}],
+   hymn:"«يا فرحة الدنيا» أو أي ترنيمة عن الفرح والمحبة",
+   tips:"خلي كل واحد ياخد دور، ولو واحد ما بيتكلمش اسأله أسئلة إجابتها أيوه / لأ أو بالإشارة."},
+ { n:3, date:"2026-12-20", dl:"الأحد ٢٠ ديسمبر", name:"يوسف النجار الطيب", icon:"🛠️",
+   key:"أسمع كلام ربنا وأطيعه",
+   verse:"«عمانوئيل الذي تفسيره: الله معنا» (متى ١: ٢٣)",
+   story:[
+    "يوسف كان نجار بسيط وطيب، وكان مخطوب لمريم.",
+    "في الحلم جاله ملاك وقال له: «لا تخف أن تأخذ مريم امرأتك».",
+    "يوسف سمع كلام الملاك من غير ما يتجادل، وفضل جنب مريم وحماها.",
+    "الملاك قال إن الطفل اسمه يسوع، ومعناه «الله معنا».",
+    "ربنا مش بعيد عننا. هو معانا في البيت وفي الكنيسة وفي كل مكان."],
+   lesson:"يسوع معناه «الله معنا». لما أسمع كلام ربنا وأطيع، أبقى مطمّن.",
+   qs:["يوسف كان بيشتغل إيه؟ (نجار)","جاله مين في الحلم؟ (ملاك)","يسوع معناه إيه؟ (الله معنا)"],
+   games:[
+    {t:"النجار وعدّة الشغل 🔨",d:"صور أدوات (شاكوش، منشار، مسمار) وصور حاجات تانية. المخدوم يختار الصورة اللي نجار بيستخدمها ويحطها في صندوق النجار."},
+    {t:"افعل ما يقوله الخادم 🎯",d:"الخادم يقول حركة بسيطة: «ارفع إيدك، صفق، ابتسم». نعمل الحركة بس لو قال «يوسف قال». نتعلم الطاعة بالضحك. كل الحركات تتعمل وانت قاعد."}],
+   fun:[
+    {t:"نجّر مذود صغير 🪵",d:"نعمل مذود من عيدان ايس كريم ولزق، أو نلصق قش على ورقة. الخادمين يقصوا ويلزقوا مع المخدومين."},
+    {t:"سباق البالونات 🎈",d:"فريقين قاعدين، كل فريق يفضل يضرب البالونة في الهوا وما تنزلش على الأرض. الكل يكسب وياخد تصفيق."}],
+   hymn:"«الله معانا» أو ترنيمة «عمانوئيل»",
+   tips:"حضّر مذود وقش حقيقي أو صورة كبيرة. امسك الحاجات الصغيرة بنفسك للي إيده ضعيفة وسيبه يلصق أو يختار."},
+ { n:4, date:"2026-12-27", dl:"الأحد ٢٧ ديسمبر", name:"الرعاة والهدية", icon:"⭐",
+   key:"وُلد لكم اليوم مخلّص.. هنروح له",
+   verse:"«لا تخافوا، فها أنا أبشركم بفرح عظيم.. إنه ولد لكم اليوم مخلص» (لوقا ٢: ١٠-١١)",
+   story:[
+    "في الليل كان رعاة بسطاء بيحرسوا الغنم في الحقل.",
+    "فجأة نور عظيم ظهر وملاك قال لهم: «لا تخافوا، أبشركم بفرح عظيم، وُلد لكم اليوم مخلّص».",
+    "الرعاة قالوا: «يالا نروح نشوفه». وراحوا بسرعة ولقوا يسوع في المذود.",
+    "فرحوا قوي ورجعوا بيسبّحوا ربنا ويحكوا للناس.",
+    "يسوع ولد عشانا كلنا، وكلنا مرحّب بينا عنده. أحسن هدية نقدمها له هي حبنا."],
+   lesson:"يسوع ولد عشانا كلنا. أنا مرحّب بيا عنده، وأقدم له قلبي وحبي.",
+   qs:["الملاك قال للرعاة إيه؟ (وُلد لكم مخلص)","الرعاة راحوا فين؟ (للمذود)","هنقدم ليسوع إيه؟ (حبنا)"],
+   games:[
+    {t:"دور على النجمة ⭐",d:"نخبي نجمة كبيرة صفرا في الأوضة (في أماكن سهلة وعلى الأرض وعلى الترابيزات). اللي يشوفها يشاور عليها. للي بكرسي متحرك: الخادم يمشي معاه."},
+    {t:"لف الهدية 🎁",d:"علبة هدية بتلف على الدايرة مع الموسيقى. لما تقف، اللي معاه يفتحها ويلاقي صورة أو حلوى أو كلمة حلوة."}],
+   fun:[
+    {t:"حفلة الميلاد 🎄",d:"نزيّن شجرة صغيرة بنجوم ورق. كل واحد يعلّق نجمة عليها اسمه."},
+    {t:"مشهد مذود تمثيلي 🎭",d:"المخدومين يلبسوا أقمشة بسيطة ويمثلوا الرعاة والملاك وطفل المذود (دمية). الخادمين يقودوا والكل يصفق. صور تذكارية في الآخر."},
+    {t:"هدايا وتوزيع 🍬",d:"توزيع هدية بسيطة وكيك للكل، ودعوة لقداس العيد."}],
+   hymn:"«ميلاد المسيح» أو «نشوف الطفل في المذود»",
+   tips:"ده آخر أسبوع قبل العيد، فخليه احتفال. صوّر المخدومين (بإذن أهاليهم)، وادعي الأهل للحضور."}
+ ]
+};
+const PROGRAM=[
+ ["٤:٠٠","استقبال وترحيب","نسلّم على كل واحد باسمه ونقعّده، ونسجّل الحضور."],
+ ["٤:١٠","صلاة وترنيمة","صلاة بسيطة وترنيمة بحركات."],
+ ["٤:٢٠","لعبة الافتتاح","لعبة حركة خفيفة نقدر نعملها وإحنا قاعدين."],
+ ["٤:٣٥","القصة والعظة","قصة قصيرة بالصور، والجملة الأساسية نكررها."],
+ ["٤:٥٠","أسئلة بسيطة","٣ أسئلة وكل واحد يجاوب أو يشاور."],
+ ["٥:٠٠","نشاط وفقرة حلوة","تلوين أو شغل يدوي أو تمثيل."],
+ ["٥:١٥","ضيافة وهدايا","حاجة حلوة، وتشجيع لكل واحد."],
+ ["٥:٢٥","صلاة الختام","صلاة، وبركة، ونوصل الكل لأهله."]
+];
+
+const $=s=>document.querySelector(s);
+const K='aqwiya.v1';
+let S=JSON.parse(localStorage.getItem(K)||'null')||{members:[],att:{}};
+const save=()=>localStorage.setItem(K,JSON.stringify(S));
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2200)}
+const TABS=[['home','🏠','الرئيسية'],['series','📖','السلسلة'],['att','✅','الحضور'],['members','👥','المخدومين'],['more','⚙️','المزيد']];
+let view='home',sub=null,selDate=null;
+function sundays(){return SERIES.weeks.map(w=>w.date)}
+function nextSunday(){const d=new Date();d.setHours(0,0,0,0);const w=d.getDay();d.setDate(d.getDate()+(7-w)%7);return d}
+function fmt(d){const y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),dd=String(d.getDate()).padStart(2,'0');return y+'-'+m+'-'+dd}
+function dayLabel(iso){const d=new Date(iso+'T00:00:00');return AR(d.getDate())+' '+['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'][d.getMonth()]}
+function go(v,s){view=v;sub=s==null?null:s;render();window.scrollTo(0,0)}
+function render(){
+ $('#nav').innerHTML=TABS.map(t=>`<button class="${view===t[0]?'on':''}" onclick="go('${t[0]}')"><span class="e">${t[1]}</span>${t[2]}</button>`).join('');
+ $('#back').style.display=(view==='home')?'none':'block';
+ ({home,series,att,members,more,program,games})[view]();
+}
+function setTitle(t){$('#ttl').textContent=t}
+function home(){
+ setTitle('الأقوياء بالمسيح');
+ const ns=nextSunday();const iso=fmt(ns);const wk=SERIES.weeks.find(w=>w.date===iso);
+ const days=Math.round((ns-new Date(new Date().setHours(0,0,0,0)))/864e5);
+ const p=S.members.length;
+ $('#app').innerHTML=`
+ <div class="card hero"><div class="big">✝️❤️</div><h2>الأقوياء بالمسيح</h2><div>كنيسة مارمرقس - دير أبو حنس</div>
+ <div style="margin-top:8px;font-size:22px">الاجتماع كل أحد الساعة ٤ م</div></div>
+ <div class="card"><b>الاجتماع الجاي:</b> ${dayLabel(iso)} ${days===0?'<span class="pill">النهارده!</span>':'<span class="pill">بعد '+AR(days)+' يوم</span>'}
+ ${wk?`<div style="margin-top:8px" class="big-txt">${wk.icon} ${wk.name}</div><button class="btn gold" onclick="go('series',${wk.n-1})">افتح خطة الأسبوع</button>`:''}</div>
+ <div class="grid">
+ <button class="tile" onclick="go('series')"><span class="e">📖</span>السلسلة والعظات</button>
+ <button class="tile" onclick="go('att',selDate)"><span class="e">✅</span>الحضور</button>
+ <button class="tile" onclick="go('members')"><span class="e">👥</span>المخدومين (${AR(p)})</button>
+ <button class="tile" onclick="go('program')"><span class="e">🕓</span>برنامج الاجتماع</button>
+ <button class="tile" onclick="go('games')"><span class="e">🎲</span>ألعاب وفقرات</button>
+ <button class="tile" onclick="go('more')"><span class="e">⚙️</span>المزيد</button></div>`;
+}
+function weekCard(w){
+ return `<div class="card"><div class="row"><span style="font-size:48px">${w.icon}</span><div><div class="sm">الأسبوع ${AR(w.n)} - ${w.dl}</div><div style="font-size:26px;font-weight:800">${w.name}</div></div></div></div>`;
+}
+function series(){
+ if(sub!=null&&typeof sub==='number'){return weekView(SERIES.weeks[sub])}
+ setTitle('سلسلة '+SERIES.title);
+ $('#app').innerHTML=`<div class="card hero"><h2>${SERIES.title}</h2><div>${SERIES.sub}</div><div style="margin-top:6px">${SERIES.slogan}</div></div>`+
+ SERIES.weeks.map((w,i)=>`<button class="tile" style="width:100%;flex-direction:row;justify-content:flex-start;gap:14px;margin:10px 0;padding:14px 16px;text-align:right" onclick="go('series',${i})"><span class="e">${w.icon}</span><span style="flex:1"><span class="sm" style="display:block">${w.dl}</span>${w.name}</span></button>`).join('');
+}
+function weekView(w){
+ setTitle('الأسبوع '+AR(w.n));
+ const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+ const gm=a=>a.map(g=>`<details open><summary>${g.t}</summary><p>${g.d}</p></details>`).join('');
+ $('#app').innerHTML=weekCard(w)+
+ `<div class="key">${w.key}</div>
+ <h3>📜 الآية</h3><div class="verse">${w.verse}</div>
+ <h3>📖 القصة (بسيطة وقصيرة)</h3><div class="card story">${w.story.map(p=>`<p>${p}</p>`).join('')}</div>
+ <h3>💡 الدرس</h3><div class="card big-txt" style="font-size:24px">${w.lesson}</div>
+ <h3>❓ أسئلة بسيطة</h3><div class="card"><ol>${li(w.qs)}</ol></div>
+ <h3>🎲 ألعاب</h3>${gm(w.games)}
+ <h3>🎉 فقرات حلوة</h3>${gm(w.fun)}
+ <h3>🎶 الترنيمة</h3><div class="card">${w.hymn}</div>
+ <h3>📝 ملاحظة للخادم</h3><div class="card">${w.tips}</div>
+ <div class="row"><button class="btn gray" onclick="go('series',${(w.n+2)%4})">⬅️ السابق</button><button class="btn" onclick="go('series',${w.n%4})">التالي ➡️</button></div>
+ <button class="btn gold" onclick="go('att','${w.date}')">✅ سجّل حضور ${w.dl}</button>
+ <button class="btn gray" onclick="shareWeek(${w.n-1})">📤 ابعت الخطة واتساب</button>`;
+}
+function shareWeek(i){const w=SERIES.weeks[i];const t=`*${w.icon} ${w.name}* - ${w.dl}\nالجملة: ${w.key}\nالآية: ${w.verse}\n\nالقصة:\n${w.story.join('\n')}\n\nالدرس: ${w.lesson}\n\nألعاب:\n${w.games.map(g=>'• '+g.t+': '+g.d).join('\n')}\n\nفقرات:\n${w.fun.map(g=>'• '+g.t+': '+g.d).join('\n')}`;
+ location.href='https://wa.me/?text='+encodeURIComponent(t)}
+function program(){
+ setTitle('برنامج الاجتماع');
+ $('#app').innerHTML=`<div class="card"><b>كل أحد الساعة ٤ م</b> (حوالي ساعة ونص)</div><div class="card">`+PROGRAM.map(p=>`<div class="tl"><b>${p[0]}</b><div><b style="color:#222;min-width:0">${p[1]}</b><div class="sm">${p[2]}</div></div></div>`).join('')+`</div>
+ <div class="card"><h3>نصايح لكل الاجتماعات</h3><ul><li>كلام قليل وصور كبيرة وصوت واضح.</li><li>كل واحد له دور، وكل واحد بنقوله اسمه.</li><li>الألعاب كلها بتتعمل وإحنا قاعدين، وكل واحد حسب قدرته.</li><li>نشجع ونصفق لكل محاولة.</li><li>خادم مع كل مخدوم محتاج مساعدة.</li></ul></div>`;
+}
+function games(){
+ setTitle('ألعاب وفقرات');
+ let h='';SERIES.weeks.forEach(w=>{h+=`<h3>${w.icon} ${w.dl}</h3>`+w.games.concat(w.fun).map(g=>`<details><summary>${g.t}</summary><p>${g.d}</p></details>`).join('')});
+ $('#app').innerHTML=h;
+}
+function att(){
+ setTitle('الحضور');
+ if(!selDate||typeof sub==='string'&&sub)selDate=(typeof sub==='string'&&sub)||selDate;
+ if(!selDate)selDate=fmt(nextSunday());
+ sub=null;
+ const dates=[...new Set([...sundays(),...Object.keys(S.att),selDate])].sort();
+ const rec=S.att[selDate]||{};
+ const pc=S.members.filter(m=>rec[m.id]==='p').length,ac=S.members.filter(m=>rec[m.id]==='a').length;
+ $('#app').innerHTML=`<div class="dates">`+dates.map(d=>`<button class="${d===selDate?'on':''}" onclick="selDate='${d}';render()">${dayLabel(d)}</button>`).join('')+`</div>
+ <div class="card stat"><div><b style="color:#2e9e5b">${AR(pc)}</b>حاضر</div><div><b style="color:#c0392b">${AR(ac)}</b>غايب</div><div><b>${AR(S.members.length)}</b>الكل</div></div>`+
+ (S.members.length?S.members.map(m=>{const s=rec[m.id];return `<div class="att ${s||''}" onclick="tog('${m.id}')"><div class="nm">${esc(m.name)}</div><div class="st">${s==='p'?'✅':s==='a'?'❌':'⬜'}</div></div>`}).join('')+`<button class="btn gray" onclick="allP()">الكل حاضر</button><div class="sm">اضغط على الاسم: ✅ حاضر ← ❌ غايب ← ⬜ بدون</div>`:`<div class="card">لسه مفيش مخدومين. ضيفهم من تبويب المخدومين.</div><button class="btn" onclick="go('members')">ضيف مخدوم</button>`);
+}
+function tog(id){const r=S.att[selDate]=S.att[selDate]||{};r[id]=r[id]==='p'?'a':r[id]==='a'?undefined:'p';if(!r[id])delete r[id];save();render()}
+function allP(){const r=S.att[selDate]=S.att[selDate]||{};S.members.forEach(m=>r[m.id]='p');save();render()}
+function members(){
+ if(sub==='new'||(sub&&sub.edit))return memberForm(sub.edit);
+ setTitle('المخدومين');
+ const total=Object.keys(S.att).length;
+ $('#app').innerHTML=`<button class="btn" onclick="go('members','new')">➕ ضيف مخدوم</button>`+
+ (S.members.length?S.members.map(m=>{const n=Object.values(S.att).filter(r=>r[m.id]==='p').length;return `<div class="card" onclick="go('members',{edit:'${m.id}'})"><div style="font-size:24px;font-weight:800">${esc(m.name)}</div><div class="sm">${m.kind?esc(m.kind)+' - ':''}${m.phone?'📞 '+esc(m.phone)+' - ':''}حضر ${AR(n)} من ${AR(total)}</div></div>`}).join(''):'<div class="card">اضغط «ضيف مخدوم» عشان تبدأ.</div>');
+}
+function memberForm(id){
+ setTitle(id?'تعديل مخدوم':'مخدوم جديد');
+ const m=id?S.members.find(x=>x.id===id):{name:'',phone:'',guardian:'',kind:'',bday:'',notes:''};
+ $('#app').innerHTML=`<div class="card"><label>الاسم</label><input id="f_name" value="${esc(m.name)}">
+ <label>موبايل ولي الأمر</label><input id="f_phone" type="tel" value="${esc(m.phone)}">
+ <label>اسم ولي الأمر</label><input id="f_guardian" value="${esc(m.guardian)}">
+ <label>نوع الإعاقة (اختياري)</label><select id="f_kind">${['','حركية','ذهنية','حركية وذهنية','أخرى'].map(k=>`<option ${k===m.kind?'selected':''} value="${k}">${k||'-- اختار --'}</option>`).join('')}</select>
+ <label>تاريخ الميلاد</label><input id="f_bday" type="date" value="${esc(m.bday)}">
+ <label>ملاحظات (دوا، أكل، احتياجات)</label><textarea id="f_notes" rows="3">${esc(m.notes)}</textarea></div>
+ <button class="btn" onclick="saveM('${id||''}')">💾 حفظ</button>
+ ${id?`<button class="btn red" onclick="delM('${id}')">🗑️ مسح</button>`:''}
+ <button class="btn gray" onclick="go('members')">رجوع</button>`;
+}
+function saveM(id){
+ const g=k=>$('#f_'+k).value.trim();if(!g('name')){toast('اكتب الاسم الأول');return}
+ const o={name:g('name'),phone:g('phone'),guardian:g('guardian'),kind:g('kind'),bday:g('bday'),notes:g('notes')};
+ if(id)Object.assign(S.members.find(x=>x.id===id),o);else S.members.push(Object.assign({id:'m'+Date.now().toString(36)},o));
+ save();toast('اتحفظ ✅');go('members');
+}
+let delArm=null;
+function delM(id){if(delArm!==id){delArm=id;toast('اضغط مسح تاني للتأكيد');setTimeout(()=>delArm=null,4000);return}
+ S.members=S.members.filter(m=>m.id!==id);save();delArm=null;toast('اتمسح');go('members')}
+function more(){
+ setTitle('المزيد');
+ $('#app').innerHTML=`<div class="card"><h3>نسخة احتياطية</h3><div class="sm">الأسماء والحضور محفوظين على موبايلك بس. خد نسخة احتياطية عشان ما تضيعش.</div>
+ <button class="btn" onclick="exportD()">📋 انسخ النسخة الاحتياطية</button>
+ <button class="btn gray" onclick="shareD()">📤 ابعتها واتساب لنفسي</button>
+ <label>لصق نسخة احتياطية للاسترجاع</label><textarea id="imp" rows="3"></textarea>
+ <button class="btn gold" onclick="importD()">⬇️ استرجاع</button></div>
+ <div class="card"><h3>تقرير الحضور</h3><button class="btn gray" onclick="report()">📊 ابعت التقرير واتساب</button></div>
+ <div class="card"><h3>عن التطبيق</h3>الأقوياء بالمسيح - كنيسة مارمرقس، دير أبو حنس.<br>الاجتماع كل أحد الساعة ٤ م.</div>`;
+}
+function exportD(){const t=JSON.stringify(S);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('اتنسخت ✅')).catch(()=>{$('#imp').value=t;$('#imp').select();toast('انسخ النص اللي في الخانة')})}
+function shareD(){location.href='https://wa.me/?text='+encodeURIComponent(JSON.stringify(S))}
+function importD(){try{const o=JSON.parse($('#imp').value);if(!o.members)throw 0;S=o;save();toast('اتسترجع ✅');go('members')}catch(e){toast('النص مش صحيح')}}
+function report(){const ds=Object.keys(S.att).sort();let t='*تقرير حضور الأقوياء بالمسيح*\n';ds.forEach(d=>{const r=S.att[d];t+=`\n${dayLabel(d)}: حاضر ${S.members.filter(m=>r[m.id]==='p').length} / ${S.members.length}`});
+ location.href='https://wa.me/?text='+encodeURIComponent(t)}
+function refreshApp(){if('caches' in window)caches.keys().then(k=>Promise.all(k.map(x=>caches.delete(x)))).then(()=>{if(navigator.serviceWorker)navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister())).then(()=>location.reload());else location.reload()});else location.reload()}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+render();
+</script></body></html>
